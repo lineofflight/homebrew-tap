@@ -1,6 +1,6 @@
 cask "canape" do
-  version "0.8.0"
-  sha256 "b41d921ec591d56ce43e7ddd7d2920bd2d3470c9824c0cd9c00f5e38af297e85"
+  version "0.9.0"
+  sha256 "edbba767df14a959316bb45954d0b2b7ded3600cae2fcb3c1bc5b9eebe042c31"
 
   url "https://cana.pe/cli/canape-#{version}.zip"
   name "Canape CLI"
