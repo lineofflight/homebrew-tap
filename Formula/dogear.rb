@@ -2,28 +2,28 @@
 class Dogear < Formula
   desc "Open loops ledger for coding agents"
   homepage "https://lineofflight.dev/dogear/"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.0/dogear-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ddc1ea301ac9d45354591a29064c0ce7e131b6d0777d81d0d9b24e548f0fdac5"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.2.1/dogear-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "9be831a4d1a0987de19370eea7d082fb56b2b7c84d2acc54cfea8f417b53bbf1"
     end
     on_intel do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.0/dogear-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "4a9e1d948919efa66daabbed9da14400dbc82432c7eede77e00282962837f0cd"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.2.1/dogear-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "f1c3143b9606b38bd759f371e6f22da569fe6fd6f82f9efcea7e68b098b29cb8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.0/dogear-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6ea3eb49030b4c9494c64cc0ab3c8c239df16ac4b5df700d09a1009a1ef95287"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.2.1/dogear-v0.2.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e7971f6a9a47a37c672c20896a4bd69eb3dc83e6f8eb4739e0c1820e04124557"
     end
     on_intel do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.0/dogear-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5db533622a2c0ee04740c5a2a873dfce6a5c83bf73d064b92d7e87b770eba65e"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.2.1/dogear-v0.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6c5a8264cf610057ef4b4834fd274bc546af409b8304d0c8f85b6d932d4530a7"
     end
   end
 
