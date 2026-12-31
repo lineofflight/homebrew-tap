@@ -2,28 +2,28 @@
 class Dogear < Formula
   desc "Ledger of open questions and parked ideas for coding agents"
   homepage "https://lineofflight.dev/dogear/"
-  version "0.2.3"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.3/dogear-v0.2.3-aarch64-apple-darwin.tar.gz"
-      sha256 "2ff135d4f44b74a63190fbfa0ef893bae5e560135ef94b54ddea61d6d7659d53"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.3.0/dogear-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3b9452f5a5ab4b1c4bdbeb6dc73ccc7e477b712bd890e8c5876b66565bbf40c5"
     end
     on_intel do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.3/dogear-v0.2.3-x86_64-apple-darwin.tar.gz"
-      sha256 "8eaef599f33120331f7024af37beeb9c4d8918bd6cf69e40c999e5f4ee68bf26"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.3.0/dogear-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "c4c2123753448d79f66397db80d4737853bb8844abd32836172ec75cdb049bf7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.3/dogear-v0.2.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "dc5b646cd2361ddd391a8ba2a3ac61ad6c042a308f4213856d09d81351706fb9"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.3.0/dogear-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2624c94bcfdc8f0287c303d67fb669e3f7507f10b455a9457bb9cfee4833d334"
     end
     on_intel do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.3/dogear-v0.2.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "79a18515aed98e1b68b9449ea640a5c910207370db4c2f2cf43121b1464e2757"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.3.0/dogear-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d41755a2a4c5863a0ba1794299bbd1a7bbb9d07bbb44a795946a4876424d0a41"
     end
   end
 
