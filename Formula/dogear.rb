@@ -1,29 +1,29 @@
 # Rendered from packaging/homebrew/dogear.rb in lineofflight/dogear on each release.
 class Dogear < Formula
-  desc "Open loops ledger for coding agents"
+  desc "Ledger of open questions and parked ideas for coding agents"
   homepage "https://lineofflight.dev/dogear/"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.2/dogear-v0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "31403a57c775dbbd6008936c8fe9a219755eb505e6ce87b96e318f9498f297a6"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.2.3/dogear-v0.2.3-aarch64-apple-darwin.tar.gz"
+      sha256 "2ff135d4f44b74a63190fbfa0ef893bae5e560135ef94b54ddea61d6d7659d53"
     end
     on_intel do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.2/dogear-v0.2.2-x86_64-apple-darwin.tar.gz"
-      sha256 "769b43f3ea72c70782ce47dfc3aaaeecc5ed279bbf784a0eff23496e41ff0c43"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.2.3/dogear-v0.2.3-x86_64-apple-darwin.tar.gz"
+      sha256 "8eaef599f33120331f7024af37beeb9c4d8918bd6cf69e40c999e5f4ee68bf26"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.2/dogear-v0.2.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "55bbe22795f633144f223695a5144af8e66a531328821997bb820e76535bef72"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.2.3/dogear-v0.2.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "dc5b646cd2361ddd391a8ba2a3ac61ad6c042a308f4213856d09d81351706fb9"
     end
     on_intel do
-      url "https://github.com/lineofflight/dogear/releases/download/v0.2.2/dogear-v0.2.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "638416daafe5843a21ea9ee9fabf9fd98fd8d965691ed9d6f145e39263f1887b"
+      url "https://github.com/lineofflight/dogear/releases/download/v0.2.3/dogear-v0.2.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "79a18515aed98e1b68b9449ea640a5c910207370db4c2f2cf43121b1464e2757"
     end
   end
 
